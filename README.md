@@ -1,5 +1,3 @@
-# bs190D
-bs190D基于YOLO的PCB表面缺陷检测系统源码 Python Django Vue3
 ## 源码问题查看主页咨询
 
 ### 一、关键词
